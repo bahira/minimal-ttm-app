@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minimal TTM App</title>
+  <style>
+    body { font-family: system-ui, sans-serif; display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 100vh; margin: 0; background: #0f0f0f; color: #fff; }
+    h1 { font-size: 2.5rem; margin-bottom: 0.5rem; }
+    p { color: #aaa; margin-bottom: 2rem; }
+    button { padding: 1rem 2rem; font-size: 1.2rem; background: #0070f3; color: white; border: none; border-radius: 8px; cursor: pointer; }
+    button:hover { background: #0051a2; }
+    #count { font-size: 4rem; margin: 1rem 0; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <h1>Smallest TTM App</h1>
+  <p>Created and ready to deploy in minutes</p>
+  <div id="count">0</div>
+  <button onclick="increment()">Click me</button>
+  <script>
+    let count = 0;
+    function increment() {
+      count++;
+      document.getElementById('count').textContent = count;
+    }
+  </script>
+</body>
+</html>
